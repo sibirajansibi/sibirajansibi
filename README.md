@@ -2,7 +2,7 @@
 
 # 🚀 Hi, I'm Sibi Rajan 👋
 
-### Software Engineer | Data Science | AI & Full-Stack Development
+### Software Engineer | Data Science | Generative AI 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2800&pause=1500&color=00D9FF&center=true&vCenter=true&width=850&lines=Data+Science+%26+Machine+Learning+%F0%9F%93%8A;Java+%7C+React+%7C+Node.js+%F0%9F%92%BB;Deep+Learning+%26+NLP+%F0%9F%A7%A0;Generative+AI+%7C+LLMs+%7C+RAG+%F0%9F%A4%96;Networking+%26+Cloud+Computing+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
 
